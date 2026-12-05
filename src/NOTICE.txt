@@ -1,0 +1,17 @@
+COPYRIGHT AND LOCAL USE NOTICE
+
+This independent tool does not modify, overwrite, replace or delete original OMSI
+or third-party vehicle files. Its vehicle support is installed as separate,
+locally generated files. No third-party assets are included in the distribution.
+
+Use only legally installed resources and only where the applicable license or
+copyright holder permits the intended use and conversion. All third-party rights
+remain with their respective holders. Do not redistribute generated vehicle or
+passenger files, including converted O3D models and textures, without permission
+from the respective rights holders. Share numerical compatibility presets instead.
+The project is not affiliated with the game, its publisher, OpenOMSI or mod authors.
+
+The software is provided AS IS without warranty. To the extent permitted by law,
+the developer disclaims liability for damages arising from use, misuse or
+unauthorized redistribution. This notice does not grant third-party permissions
+or override applicable law or license terms.
