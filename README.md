@@ -23,7 +23,7 @@ If the in-game settings window captures input, press **Ctrl+Alt+F11** (default) 
 
 ## Beta testing
 
-Tested with OpenOMSI 0.3.52; compatibility varies with vehicles and maps. The basic Gillig ramp service has been tested in game. Wider lift, multiple-bay and map coverage is still being evaluated. Report reproducible issues with the vehicle, map, OpenOMSI version, steps, screenshots and relevant log excerpts. Remove personal paths and other private information before uploading. Do not upload third-party vehicle or passenger assets.
+Tested with OpenOMSI 0.3.52; compatibility varies with vehicles and maps. The basic NL202 ramp service has been tested in game. Wider lift, multiple-bay and map coverage is still being evaluated. Report reproducible issues with the vehicle, map, OpenOMSI version, steps, screenshots and relevant log excerpts. Remove personal paths and other private information before uploading. Do not upload third-party vehicle or passenger assets.
 
 ## Source and license
 
